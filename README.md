@@ -2,7 +2,7 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=800&height=80&lines=Francisco+Neto;Fullstack+Developer+%C2%B7+AI+Automation)](https://portfolio-three-gold-45.vercel.app/)
 
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-9B5CFF?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-three-gold-45.vercel.app/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-9B5CFF?style=for-the-badge&logo=vercel&logoColor=white)](https:/chiconeto.dev/)
 [![LinkedIn][badge-linkedin]](https://www.linkedin.com/in/jfrancisco-neto/)
 [![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:franciscoaneto13@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/chicooneto__/)

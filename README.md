@@ -11,7 +11,9 @@
 
 ### Sobre Mim
 
-Sou **Fullstack Developer · AI Automation** na IA Infinity, onde desenvolvo CRMs, integrações com WhatsApp e automações com n8n e IA para empresas.
+Sou **Fullstack Developer · AI Automation**. Construo sistemas sob medida, integrações e automações com IA para empresas, e respondo por eles **do pedido à produção**.
+
+No dia a dia, desenvolvo CRMs, sistemas internos, rotinas financeiras e atendimento no WhatsApp e no Instagram pela API oficial da Meta.
 
 Fora do trabalho, crio e publico meus próprios produtos, do banco à interface, em Docker na minha VPS.
 
@@ -93,7 +95,6 @@ Cursando **Ciência da Computação** na Afya Centro Universitário UNIMA, em Al
 
 ![OpenAI][badge-openai]
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![API Oficial da Meta](https://img.shields.io/badge/API_Oficial_da_Meta-0467DF?style=for-the-badge&logo=meta&logoColor=white)
 
 **Infra & Ferramentas**
